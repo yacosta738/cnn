@@ -1,0 +1,70 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS / Windows files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# TensorBoard logs
+tensorboard_logs/
+tb_logs/
+
+# Models and large artifacts (consider storing models separately or with LFS)
+models/*.h5
+models/*.keras
+models/*.ckpt
+models/*.pt
+
+# Dataset artifacts to ignore (corrupt/system files)
+datasets/_corrupt/
+datasets/**/.DS_Store
+datasets/**/Thumbs.db
+
+# Environment files
+.env
+.envrc
+
+# Local config
+local_settings.py
+
+# Misc
+*.swp
+*~
